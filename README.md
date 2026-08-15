@@ -1,6 +1,6 @@
 # Environment
 
-Video: [Watch this lesson](https://www.youtube.com/playlist?list=PLcefVHICSaCM)
+Video: [Watch this lesson](https://www.youtube.com/playlist?list=PLR8VoddpRb1g)
 
 For this module, all you need is Python with Jupyter.
 
