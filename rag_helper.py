@@ -34,7 +34,7 @@ class RAGBase:
         self.prompt_template = prompt_template
         self.model = model
 
-    def search(self, query, num_results=5):
+    def search(self, query, num_results=2):
         boost_dict = {'question': 3.0, 'section': 0.5}
         filter_dict = {'course': self.course}
 
